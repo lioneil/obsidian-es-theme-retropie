@@ -1,165 +1,177 @@
-# Obsidian
+<h1 align="center">OBSIDIAN</h1>
 
-Obsidian is an EmulationStation theme for RetroPie.
+<p align="center">
+  <img src="https://img.shields.io/badge/tested%20on-RetroPie-red" alt="Tested on RetroPie">
+  <img src="https://img.shields.io/badge/screen-16%3A9-informational" alt="Screen: 16:9">
+  <img src="https://img.shields.io/badge/EmulationStation-RetroPie-success" alt="EmulationStation, RetroPie">
+  <a href="https://github.com/lioneil/obsidian-es-theme-retropie/actions/workflows/ci.yml"><img src="https://github.com/lioneil/obsidian-es-theme-retropie/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/lioneil/obsidian-es-theme-retropie/releases"><img src="https://img.shields.io/github/v/release/lioneil/obsidian-es-theme-retropie" alt="Latest release"></a>
+</p>
 
-```
-based on art-book by anthonycaccese - https://github.com/anthonycaccese/es-theme-art-book
-based on carbon v2.5 - 2020-11-17 by Tomaz
-based on carbon v2.4 by Rookervik
-based on simple(c) Nils Bonenberger - nilsbyte@nilsbyte.de - http://blog.nilsbyte.de/
-For use with EmulationStation (http://www.emulationstation.org/)
-```
-See [Carbon's CHANGELOG](./CARBON_CHANGELOG.txt) for details regarding the Carbon Theme.
+Obsidian is an EmulationStation theme for RetroPie. Every layout is built for 16:9 screens.
 
-
+> [!TIP]
+> Using a 4:3 handheld on Rocknix or Batocera? Try the sister theme [Arc Stones](https://github.com/lioneil/arc-stones-es-theme) instead.
 
 ## Table of Contents
 
-- [Features](#features)
-- [Installation](#installation)
-- [Launch Images](#launch-images)
-- [Custom Collections](#custom-collections)
-- [Splashscreens](#splashscreens)
-- [Pause Overlays](#pause-overlays)
-- [Attributions](#attributions)
+- [✨ Features](#-features)
+- [🎨 Theme Configuration](#-theme-configuration)
+- [📦 Installation](#-installation)
+- [🎬 Scraping Game Assets](#-scraping-game-assets)
+- [🚀 Launch Images](#-launch-images)
+- [📚 Custom Collections](#-custom-collections)
+- [💡 Splashscreens](#-splashscreens)
+- [🎮 Pause Overlays](#-pause-overlays)
+- [🧰 Development](#-development)
+- [🙏 Credits](#-credits)
 
+## ✨ Features
 
-## Features
+The theme supports all four of EmulationStation's gamelist view styles:
 
-The theme supports RetroPie/EmulationStation's 4 gamelist view style in a 16:9 aspect ratio.
-
-- Basic
-- Detailed
-- Video
-- Grid
-
+- 📋 Basic
+- 🖼️ Detailed
+- 🎞️ Video
+- 🔲 Grid
 
 ### System View
 
-**Default Platform**
-
-Uses colorful platform logos from carbon theme.
-
-![Systems View - Platform](./assets/screenshots/ui.system.platform.png)
-
-**Custom Collection**
-
-Supports various game collections and series.
-
-![Systems View - Custom Collection](./assets/screenshots/ui.system.collection.png)
-
-**Custom System**
-
-Adds custom systems logos (e.g. romhacks, openbor, homebrews, etc)
+Platforms use the colorful logos from the Carbon theme. Each supported custom collection ships with its own artwork, and custom systems such as ROM hacks, OpenBOR, homebrews and bootlegs have their own logos.
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td> <img src="./assets/screenshots/ui.system.custom-system.png"> </td>
-      <td> <img src="./assets/screenshots/ui.system.bootleg.png"> </td>
+      <td> <img src="./assets/screenshots/ui.system.platform.png" alt="System view, platform"> </td>
+      <td> <img src="./assets/screenshots/ui.system.collection.png" alt="System view, custom collection"> </td>
+    </tr>
+    <tr>
+      <td> <img src="./assets/screenshots/ui.system.custom-system.png" alt="System view, custom system"> </td>
+      <td> <img src="./assets/screenshots/ui.system.bootleg.png" alt="System view, bootleg games"> </td>
     </tr>
   </tbody>
 </table>
-
 
 ### Basic View
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td colspan="2"> <img src="./assets/screenshots/ui.basic.collection.png"> </td>
+      <td colspan="2"> <img src="./assets/screenshots/ui.basic.collection.png" alt="Basic view, custom collection"> </td>
     </tr>
     <tr>
-      <td> <img src="./assets/screenshots/ui.basic.png"> </td>
-      <td> <img src="./assets/screenshots/ui.basic.snes.png"> </td>
+      <td> <img src="./assets/screenshots/ui.basic.png" alt="Basic view"> </td>
+      <td> <img src="./assets/screenshots/ui.basic.snes.png" alt="Basic view, SNES"> </td>
     </tr>
   </tbody>
 </table>
 
-
 ### Detailed / Video View
 
-> [!NOTE]
-> **Video View** is same layout as Detailed View, but a video will play in the background after a delay (requires scraping video enabled). \
-> Disable OMX Player in the Menu if you're on Raspberry Pi.
-
+The Detailed view shows scraped media (cover, screenshot, marquee) alongside the gamelist.
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td colspan="2"> <img src="./assets/screenshots/ui.detailed.png"> </td>
+      <td colspan="2"> <img src="./assets/screenshots/ui.detailed.png" alt="Detailed view"> </td>
     </tr>
     <tr>
-      <td> <img src="./assets/screenshots/ui.detailed.metalslug.png"> </td>
-      <td> <img src="./assets/screenshots/ui.detailed.sonic.png"> </td>
+      <td> <img src="./assets/screenshots/ui.detailed.metalslug.png" alt="Detailed view, Metal Slug"> </td>
+      <td> <img src="./assets/screenshots/ui.detailed.sonic.png" alt="Detailed view, Sonic"> </td>
     </tr>
   </tbody>
 </table>
+
+> [!NOTE]
+> Video View uses the same layout as Detailed View, and plays a video in the background after a delay. It needs videos scraped for your games. On a Raspberry Pi, turn off OMX Player in the menu.
 
 ### Grid View
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td colspan="2"> <img src="./assets/screenshots/ui.grid.scraped.png"> </td>
+      <td colspan="2"> <img src="./assets/screenshots/ui.grid.scraped.png" alt="Grid view, scraped"> </td>
     </tr>
     <tr>
-      <td> <img src="./assets/screenshots/ui.grid.allgames.png"> </td>
-      <td> <img src="./assets/screenshots/ui.grid.romhacks.png"> </td>
+      <td> <img src="./assets/screenshots/ui.grid.allgames.png" alt="Grid view, all games"> </td>
+      <td> <img src="./assets/screenshots/ui.grid.romhacks.png" alt="Grid view, ROM hacks"> </td>
     </tr>
   </tbody>
 </table>
 
-### RetroPie Screens
+### RetroPie Menu
+
+The RetroPie setup menu is themed in every view style.
 
 <table style="width: 100%">
   <tbody>
     <tr>
       <td colspan="3">
         <div style="margin-bottom: 4px; text-align: center"><strong>System View</strong></div>
-        <img src="./assets/screenshots/ui.system.retropie.png">
-    </td>
+        <img src="./assets/screenshots/ui.system.retropie.png" alt="RetroPie menu, system view">
+      </td>
     </tr>
     <tr>
       <td>
         <div style="margin-bottom: 4px; text-align: center"><strong>Basic View</strong></div>
-        <img src="./assets/screenshots/ui.basic.retropie.png">
+        <img src="./assets/screenshots/ui.basic.retropie.png" alt="RetroPie menu, basic view">
       </td>
       <td>
         <div style="margin-bottom: 4px; text-align: center"><strong>Detailed / Video View</strong></div>
-        <img src="./assets/screenshots/ui.detailed.retropie.png">
+        <img src="./assets/screenshots/ui.detailed.retropie.png" alt="RetroPie menu, detailed view">
       </td>
       <td>
         <div style="margin-bottom: 4px; text-align: center"><strong>Grid View</strong></div>
-        <img src="./assets/screenshots/ui.grid.retropie.png">
+        <img src="./assets/screenshots/ui.grid.retropie.png" alt="RetroPie menu, grid view">
       </td>
     </tr>
   </tbody>
 </table>
 
+## 🎨 Theme Configuration
 
-## Installation
+RetroPie's EmulationStation has no theme options menu, so the theme reads its options from [settings.xml](./settings.xml). Edit the file in the theme folder, then restart EmulationStation.
 
-**Using Git**:
+| Variable | Values |
+| --- | --- |
+| `showCustomCollectionLineart` | `true` (default), `false` |
+| `gridLayoutType` | `artbook` (default), `bg-image`, `bg-video`, `framed-image`, `framed-video` |
+| `viewMetadata` | `true` (default), `false` |
+| `systemTurnOnGuides` | `false` (default), `true` |
+
+- `showCustomCollectionLineart` shows the line art behind each custom collection.
+- `gridLayoutType` picks the Grid layout. `artbook` adds a sidebar with the selected game's metadata; the `framed-` layouts drop the gradient and add a border.
+- `viewMetadata` set to `false` hides the metadata in the Detailed and Video views, leaving the image and marquee.
+- `systemTurnOnGuides` draws positioning guides, for debugging or extending the theme.
+
+## 📦 Installation
+
+The theme folder goes in `~/.emulationstation/themes/obsidian` on RetroPie.
+
+**Release zip (recommended)**
+
+1. Download the latest zip from the [releases page](https://github.com/lioneil/obsidian-es-theme-retropie/releases).
+2. Extract it to `~/.emulationstation/themes/obsidian`.
+
+**Git**
+
+From `~/.emulationstation/themes`, run:
 
 ```bash
-cd ~/.emulationstation/themes
-git clone --depth=1 git@github.com:lioneil/obsidian-es-theme-retropie.git obsidian
+git clone --depth=1 https://github.com/lioneil/obsidian-es-theme-retropie.git obsidian
 ```
 
-**Manual installation**:
+**Enable the theme**
 
-- Download the [latest](https://github.com/lioneil/obsidian-es-theme-retropie/releases) zip file (the highest tag will always be the latest stable release).
-- Extract the contents to `/home/<user>/.emulationstation/themes/obsidian/` directory.
+Pick it under _UI Settings > Theme Set_, then restart EmulationStation.
 
-See other [releases](https://github.com/lioneil/obsidian-es-theme-retropie/releases).
+The scripts in `.bin/` run on the device, from the theme folder.
 
+## 🎬 Scraping Game Assets
 
-## Scraping Game Assets
+The theme is designed around scraped media (covers, screenshots, marquees). EmulationStation's built-in scraper does not produce the artwork the layouts expect. [Skyscraper](https://github.com/Gemba/skyscraper), available from RetroPie Setup, does.
 
-I don't think the default scraper will look right out-of-the-box. I used the other scraping tool from the RetroPie settings, _skyscraper_.
-
-Here's my artwork.xml (place in ~/.skyscraper/artwork.xml):
+A minimal `~/.skyscraper/artwork.xml`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -172,171 +184,225 @@ Here's my artwork.xml (place in ~/.skyscraper/artwork.xml):
 </artwork>
 ```
 
-## Launch Images
+## 🚀 Launch Images
 
-> This feature is optional. See the section about installing Launch Images if you want this feature.
+Launch images are optional. They replace RetroPie's default runcommand screen (the screen shown while runcommand starts your emulator) with a per-system image.
 
-The theme can add custom launch images per system in place of the default runcommand screen. The runcommand screen is RetroPie's script responsible to launch your emulators/games. This screen shows the runcommand's configurations and features.
+<table style="width: 100%">
+  <tbody>
+    <tr>
+      <td>
+        <div style="margin-bottom: 4px; text-align: center"><strong>Default runcommand screen</strong></div>
+        <img src="./assets/screenshots/launching-default.png" alt="Default runcommand screen">
+      </td>
+      <td>
+        <div style="margin-bottom: 4px; text-align: center"><strong>Obsidian launch image (Neo Geo)</strong></div>
+        <img src="./assets/launching/neogeo/launching.png" alt="Neo Geo launch image">
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-Here is the default runcommand screen:
+**Installation**
 
-![Runcommand Default](./assets/screenshots/launching-default.png)
-
-Here is the theme's replacement launch image for NeoGeo:
-
-![Neogeo Launch Menu](./assets/launching/neogeo/launching.png)
-
-### Installing Launch Images
-
-Run the script `install-launch-images.sh` included in this theme.
+From the theme folder (`~/.emulationstation/themes/obsidian`), make the script executable:
 
 ```bash
-cd ~/.emulationstation/themes/obsidian # or wherever you installed the theme.
-chmod a+x .bin/install-launch-images.sh # to allow it to execute under your user
-.bin/install-launch-images.sh # run it
+chmod a+x .bin/install-launch-images.sh
 ```
 
-The script will simply copy files from `./assets/launchers/` to `/opt/retropie/configs/`. Check the script included in this theme for the code.
-
-Make sure "Launch menu art" is Disabled. In EmulationStation, go to RetroPie Setup > configuration / tools > runcommand. Set "Launch menu art" to Disabled. Otherwise the game's scraped box art will show up on the runcommand screen. More details about Launch Menu can be found in the [RetroPie docs](https://retropie.org.uk/docs/Runcommand/#adding-custom-launching-images).
-
-There is also an uninstall script which simply removes all `/opt/retropie/configs/*/launching.png` files.
+Run it:
 
 ```bash
-cd ~/.emulationstation/themes/obsidian # or wherever you installed the theme.
+.bin/install-launch-images.sh
+```
+
+The script copies the files from `assets/launching/` to `/opt/retropie/configs/`. You can also copy them by hand.
+
+Then turn off launch menu art, or the game's scraped box art shows on the runcommand screen instead. In EmulationStation, go to _RetroPie Setup > Configuration / Tools > runcommand_ and set _Launch menu art_ to Disabled. The [RetroPie docs](https://retropie.org.uk/docs/Runcommand/#adding-custom-launching-images) have more on launch images.
+
+**Uninstall**
+
+The uninstall script removes every `/opt/retropie/configs/*/launching.png` file. From the theme folder, make it executable:
+
+```bash
 chmod a+x .bin/uninstall-launch-images.sh
+```
+
+Run it:
+
+```bash
 .bin/uninstall-launch-images.sh
 ```
 
-And of course, you can always just manually copy the files from `./assets/launching/` and paste them in `/opt/retropie/configs/`.
+## 📚 Custom Collections
 
-## Custom Collections
+The theme ships artwork for game collections and series. In EmulationStation, go to _Menu > Game Collection Settings > Create New Custom Collection from Theme_, pick a collection and start adding games. A script can fill most of them for you.
 
-The theme supports various game collections (e.g. streetfighter, megamanx, etc).
+**Filled by the script**
 
-![Systems View - Custom Collection](./assets/screenshots/ui.system.collection.png)
+| Folder | Series |
+| --- | --- |
+| `artoffighting` | Art of Fighting |
+| `asterix` | Asterix |
+| `contra` | Contra |
+| `darkstalkers` | Darkstalkers |
+| `earthwormjim` | Earthworm Jim |
+| `fatalfury` | Fatal Fury |
+| `finalfight` | Final Fight |
+| `jojo` | JoJo's Bizarre Adventure |
+| `kof` | The King of Fighters |
+| `marvelvscapcom` | Marvel vs. Capcom |
+| `megamanx` | Mega Man X |
+| `metalslug` | Metal Slug |
+| `metroid` | Metroid |
+| `pokemon` | Pokemon |
+| `powerinstinct` | Power Instinct |
+| `romhacks` | ROM Hacks |
+| `samuraishodown` | Samurai Shodown |
+| `sonic` | Sonic the Hedgehog |
+| `streetfighter` | Street Fighter |
+| `streetsofrage` | Streets of Rage |
+| `supermario` | Super Mario |
+| `tmnt` | Teenage Mutant Ninja Turtles |
+| `zelda` | The Legend of Zelda |
 
-In EmulationStation, go to Menu > Game Collection Settings > Create New Custom Collection from Theme, pick the collection you want and start adding games. There is a way to automate this process, detailed below.
+**Filled by hand** (use _Create New Custom Collection from Theme_)
 
-**Automatic Custom Collection from Theme**
+| Folder | Series |
+| --- | --- |
+| `beatemup` | Beat 'em Up |
+| `bootlegs` | Bootleg Games |
 
-The theme comes with a (low-tech) script to automate the collections of games.
+### Automatic Custom Collections
+
+The theme comes with a low-tech script that fills the collections for you.
+
+From the theme folder (`~/.emulationstation/themes/obsidian`), make the script executable:
 
 ```bash
-cd ~/.emulationstation/themes/obsidian # or wherever you installed the theme.
 chmod a+x .bin/generate-custom-collections.sh
+```
+
+Run it:
+
+```bash
 .bin/generate-custom-collections.sh
+```
 
-# or add -f flag to DELETE ALL ~/.emulationstation/collections/custom-[supported].cfg files first
-# then force regenerate them. Only supported custom collections are deleted,
-# your own custom-*.cfg will not be touched.
-.bin/generate-custom-collections.sh -f
+Flags:
 
-# or add -n flag to only scan for a specific supported collection
-.bin/generate-custom-collections.sh -n streetfighter
-# add -f to force renegeration of custom-streetfighter.cfg file
+- `-f` deletes all the supported `custom-<name>.cfg` files first, then regenerates them.
+- `-n <name>` scans for one supported collection only.
+- `-fn <name>` forces regeneration of a single collection.
+- `-l` prints the list of supported collections.
+
+> [!CAUTION]
+> `-f` deletes the `.cfg` files of every supported collection in `~/.emulationstation/collections` before regenerating them. Your own `custom-*.cfg` files are left alone.
+
+For example, to force regeneration of one collection:
+
+```bash
 .bin/generate-custom-collections.sh -fn streetfighter
 ```
 
-This will generate `custom-<collection-name>.cfg` in `~/.emulationstation/collections` directory.
-
-Then in EmulationStation, go to Main Menu (press start) > Game Collection Settings > Custom Game Collections, and check all desired collections.
-
-Please see [list](./SUPPORTED_CUSTOM_COLLECTIONS.txt) of currently supported game collections. The list might expand.
+The script writes `custom-<collection-name>.cfg` files to `~/.emulationstation/collections`. Then in EmulationStation, go to Main Menu (press start) > Game Collection Settings > Custom Game Collections, and check the collections you want.
 
 **How it works**
 
-The script will attempt to read your `roms` directory, and try to regex-match the file names found againts a preset of known file names for a given custom-collection. It's pretty low-tech in a sense that the association between a custom-collection and what games goes in that collection is hardcoded in the script. Check out the [script](./.bin/generate-custom-collections.sh) to see the list of files and it's associated custom-collection.
+The script reads your `roms` directory and regex-matches the file names it finds against a preset of known file names for each collection. It is low-tech: the link between a collection and its games is hardcoded in the [script](./.bin/generate-custom-collections.sh), which also lists the file names for each collection. [SUPPORTED_CUSTOM_COLLECTIONS.txt](./SUPPORTED_CUSTOM_COLLECTIONS.txt) lists the collections it fills.
 
+## 💡 Splashscreens
 
-## Splashscreens
+The theme comes with three [RetroPie splashscreens](https://retropie.org.uk/docs/Splashscreen/). Pick one, or let RetroPie show one at random on boot.
 
-The theme comes with its custom [RetroPie Splashscreens](https://retropie.org.uk/docs/Splashscreen/). Please note, splashscreens are only available on the Raspberry Pi.
-
-> Choose one of the three, or randomly show on boot.
+> [!NOTE]
+> Splashscreens only work on a Raspberry Pi.
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td>
-        <img src="./assets/splashscreens/splashscreen.png">
-      </td>
-      <td>
-        <img src="./assets/splashscreens/splashscreen.now-loading.png">
-      </td>
-      <td>
-        <img src="./assets/splashscreens/splashscreen-now-loading-with-retropie-logo.png">
-      </td>
+      <td> <img src="./assets/splashscreens/splashscreen.png" alt="Splashscreen"> </td>
+      <td> <img src="./assets/splashscreens/splashscreen.now-loading.png" alt="Splashscreen, now loading"> </td>
+      <td> <img src="./assets/splashscreens/splashscreen-now-loading-with-retropie-logo.png" alt="Splashscreen, now loading with RetroPie logo"> </td>
     </tr>
   </tbody>
 </table>
 
 **Installation**
 
+From the theme folder (`~/.emulationstation/themes/obsidian`), make the script executable:
+
 ```bash
-cd ~/.emulationstation/themes/obsidian # or wherever you installed the theme.
-chmod a+x .bin/install-splashscreens.sh # to allow it to execute under your user
-.bin/install-splashscreens.sh # run it
+chmod a+x .bin/install-splashscreens.sh
 ```
 
-This will copy files from `assets/splashscreens/` to `~/RetroPie/splashscreens`.
+Run it:
 
-Then in EmulationStation settings, choose your desired splashscreen as described in the [docs](https://retropie.org.uk/docs/Splashscreen).
+```bash
+.bin/install-splashscreens.sh
+```
 
-## Pause Overlays
+The script copies the files from `assets/splashscreens/` to `~/RetroPie/splashscreens`. Then pick a splashscreen in RetroPie Setup, as described in the [docs](https://retropie.org.uk/docs/Splashscreen).
 
-RetroArch supports [Overlays](https://docs.libretro.com/guides/libretro-overlays/), most commonly used for bezels (border artwork, marquees, etc). Pause Overlays are custom overlays that combines RetroArch's pause state, while simultaneously toggling an overlay.
+## 🎮 Pause Overlays
 
-Here's another repository that does the same thing: [svera/arcade-pause-overlays](https://github.com/svera/arcade-pause-overlays)
+RetroArch supports [overlays](https://docs.libretro.com/guides/libretro-overlays/), most commonly used for bezels (border artwork, marquees and the like). Pause overlays combine RetroArch's pause state with toggling an overlay. Here is another repository that does the same thing: [svera/arcade-pause-overlays](https://github.com/svera/arcade-pause-overlays).
 
-The theme offers a simple pause overlay for your RetroPie:
+The theme offers a simple pause overlay in two colors, plus a Neo Geo one:
 
 <table style="width: 100%">
   <tbody>
     <tr>
-      <td colspan="3">
-        <img src="./assets/pause/generic/pause-yellow-transparent-overlay.png">
-    </td>
+      <td colspan="2">
+        <img src="./assets/pause/generic/pause-yellow-transparent-overlay.png" alt="Generic pause overlay, yellow">
+      </td>
     </tr>
     <tr>
-      <td colspan="3"><strong>Other Pause Overlays</strong></td>
+      <td colspan="2"><strong>Other Pause Overlays</strong></td>
     </tr>
     <tr>
       <td>
-        <img src="./assets/pause/generic/pause-white-transparent-overlay.png">
+        <img src="./assets/pause/generic/pause-white-transparent-overlay.png" alt="Generic pause overlay, white">
       </td>
       <td>
-        <img src="./assets/pause/neogeo/pause-neogeo-overlay.png">
+        <img src="./assets/pause/neogeo/pause-neogeo-overlay.png" alt="Neo Geo pause overlay">
       </td>
     </tr>
   </tbody>
 </table>
 
+Pausing a game run by RetroArch looks like this:
+
+![Pause overlay in game](./assets/screenshots/ui.pause.png)
+
 **Installation**
 
-Install via script:
+The available overlays are `generic` and `neogeo`, or `all` for both. The [assets/pause](./assets/pause/) directory holds them all.
+
+> [!WARNING]
+> The installer edits your RetroArch config (`/opt/retropie/configs/all/retroarch.cfg` for `generic`, or the system's own `retroarch.cfg` for a system overlay) and backs it up to `retroarch.cfg.bak` first.
+
+From the theme folder (`~/.emulationstation/themes/obsidian`), make the script executable:
 
 ```bash
-cd ~/.emulationstation/themes/obsidian # or wherever you installed the theme.
-chmod a+x .bin/install-pause-overlays.sh # to allow it to execute under your user
-
-.bin/install-pause-overlays.sh <overlay>
-
-# where <overlay> is one of the supported overlays.
-# E.g.
-.bin/install-pause-overlays.sh generic # will install the generic overlay
+chmod a+x .bin/install-pause-overlay.sh
 ```
 
-For list of all supported Pause Overlays, look into the [assets/pause](./assets/pause/) directory. Supported system will expand in future releases.
+Install an overlay by name, for example `generic`:
 
-Once installed - for example the `generic` overlay - it will attempt to override values in `/opt/retropie/configs/all/retroarch.cfg`:
+```bash
+.bin/install-pause-overlay.sh generic
+```
+
+The script writes the following to your RetroArch config (the path shown is for the `generic` overlay):
 
 ```env
 input_overlay_enable = true
 input_overlay = "~/.config/retroarch/overlays/pause/generic/obsidian-generic-pause-overlay.cfg"
 ```
 
-Then there is a bit of manual setup for you to do. In `/opt/retropie/configs/all/retroarch.cfg`, override the input overlay trigger to be the same as pause toggle key:
+Then a bit of manual setup is left. In `/opt/retropie/configs/all/retroarch.cfg`, set the overlay trigger to the same key as the pause toggle:
 
 ```env
 input_pause_toggle = "p"  # keyboard "P"
@@ -346,26 +412,34 @@ input_pause_toggle_btn = "10" # specify your controller pause, 10 might not be t
 input_overlay_next_btn = "10" # specify your controller pause
 ```
 
-Pausing any RetroArch-run game, will look something like:
+The input settings can also be changed in RetroArch's GUI under Configuration > Input.
 
-![Screenshot - Pause Overlay](./assets/screenshots/ui.pause.png)
+Once installed, feel free to go into the `~/.config/retroarch/overlays/pause/` directory and edit the `.cfg` file to your liking.
 
-The input settings can also be done in RetroArch GUI > Configuration > Input.
+## 🧰 Development
 
-Once installation is done, feel free to go into `~/.config/retroarch/overlays/pause/` directory and modify the `.cfg` file to your liking.
+The theme is plain XML and image files. CI checks that every XML file is well-formed and that every file the XML references exists.
 
-## Conclusion
+> [!TIP]
+> [MAINTENANCE.md](./MAINTENANCE.md) has how to test a change on a device, how to run the checks locally and how to cut a release.
 
-Thank you for checking out the theme! :heart:
+## 🙏 Credits
 
-I will be looking to expand the supported custom collection, splashscreens, and pause overlays in future releases. I am also looking into per-game pause overlay, where you can cycle through characters movelist when you pause the game (maybe on a separate repository).
+Obsidian is based on [art-book](https://github.com/anthonycaccese/es-theme-art-book) by anthonycaccese, Carbon v2.5 by Tomaz, Carbon v2.4 by Rookervik (Eric Hettervik), and Simple by Nils Bonenberger. [CARBON_CHANGELOG.txt](./CARBON_CHANGELOG.txt) has the Carbon history.
 
----
+**Artwork**
 
-### Attributions
+- System logos are from the [Carbon theme](https://github.com/RetroPie/es-theme-carbon-2021).
+- Additional system, platform and console logos are from [Dan Patrick](https://archive.org/details/console-logos-professionally-redrawn-plus-official-versions).
+- The [Bootleg Games](./bootlegs/marquee.png) logo was created by the author.
+- The "ROM" text in the [ROMHacks](./romhacks/marquee.png) logo was generated with [Text Studio](https://www.textstudio.com/).
+- The "Hacks" text in the [ROMHacks](./romhacks/marquee.png) logo uses Lazer '84, a free font inspired by the 80s, designed by [Juan Hodgson](https://www.behance.net/gallery/31261857/LAZER-84-Free-Font).
 
-- System logos directly copied from [carbon theme](https://github.com/RetroPie/es-theme-carbon-2021)
-- Additional system, platform, and console logos from [Dan Patrick](https://archive.org/details/console-logos-professionally-redrawn-plus-official-versions)
-- [Bootleg Games](./bootlegs/marquee.png) logo created by me.
-- "ROM" text in [ROMHacks](./romhacks/marquee.png) logo generated from <a href="https://www.textstudio.com/">Text Studio</a>
-- "Hacks" text in [ROMHacks](./romhacks/marquee.png) logo used Lazer '84 Font - a free font inspired in 80's. Designed by [Juan Hodgson](https://www.behance.net/gallery/31261857/LAZER-84-Free-Font).
+**Fonts**
+
+- Cabin by Pablo Impallari (SIL Open Font License 1.1, from Google Fonts).
+- Changa One by Eduardo Tunni (SIL Open Font License 1.1, from Google Fonts).
+
+**Trademarks**
+
+Game, console and company names, logos and artwork belong to their respective owners. They are used here for identification.
