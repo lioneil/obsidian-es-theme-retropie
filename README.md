@@ -1,6 +1,7 @@
 <h1 align="center">OBSIDIAN</h1>
 
 <p align="center">
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey" alt="License: CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/tested%20on-RetroPie-red" alt="Tested on RetroPie">
   <img src="https://img.shields.io/badge/screen-16%3A9-informational" alt="Screen: 16:9">
   <img src="https://img.shields.io/badge/EmulationStation-RetroPie-success" alt="EmulationStation, RetroPie">
@@ -25,6 +26,7 @@ Obsidian is an EmulationStation theme for RetroPie. Every layout is built for 16
 - [🎮 Pause Overlays](#-pause-overlays)
 - [🧰 Development](#-development)
 - [🙏 Credits](#-credits)
+- [📄 License](#-license)
 
 ## ✨ Features
 
@@ -442,4 +444,8 @@ Obsidian is based on [art-book](https://github.com/anthonycaccese/es-theme-art-b
 
 **Trademarks**
 
-Game, console and company names, logos and artwork belong to their respective owners. They are used here for identification.
+Game, console and company names, logos and artwork belong to their respective owners. They are used here for identification and are outside the theme's license.
+
+## 📄 License
+
+The theme's own XML, layouts and original art are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE](./LICENSE). Bundled fonts keep their SIL Open Font License 1.1.
