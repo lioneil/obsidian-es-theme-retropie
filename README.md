@@ -15,26 +15,26 @@ Obsidian is an EmulationStation theme for RetroPie. Every layout is built for 16
 
 ## Table of Contents
 
-- [✨ Features](#-features)
-- [🎨 Theme Configuration](#-theme-configuration)
-- [📦 Installation](#-installation)
-- [🎬 Scraping Game Assets](#-scraping-game-assets)
-- [🚀 Launch Images](#-launch-images)
-- [📚 Custom Collections](#-custom-collections)
-- [💡 Splashscreens](#-splashscreens)
-- [🎮 Pause Overlays](#-pause-overlays)
-- [🧰 Development](#-development)
-- [🙏 Credits](#-credits)
-- [📄 License](#-license)
+- [Features](#features)
+- [Theme Configuration](#theme-configuration)
+- [Installation](#installation)
+- [Scraping Game Assets](#scraping-game-assets)
+- [Launch Images](#launch-images)
+- [Custom Collections](#custom-collections)
+- [Splashscreens](#splashscreens)
+- [Pause Overlays](#pause-overlays)
+- [Development](#development)
+- [Credits](#credits)
+- [License](#license)
 
-## ✨ Features
+## Features
 
 The theme supports all four of EmulationStation's gamelist view styles:
 
-- 📋 Basic
-- 🖼️ Detailed
-- 🎞️ Video
-- 🔲 Grid
+- Basic
+- Detailed
+- Video
+- Grid
 
 ### System View
 
@@ -129,7 +129,7 @@ The RetroPie setup menu is themed in every view style.
   </tbody>
 </table>
 
-## 🎨 Theme Configuration
+## Theme Configuration
 
 RetroPie's EmulationStation has no theme options menu, so the theme reads its options from [settings.xml](./settings.xml). Edit the file in the theme folder, then restart EmulationStation.
 
@@ -145,7 +145,7 @@ RetroPie's EmulationStation has no theme options menu, so the theme reads its op
 - `viewMetadata` set to `false` hides the metadata in the Detailed and Video views, leaving the image and marquee.
 - `systemTurnOnGuides` draws positioning guides, for debugging or extending the theme.
 
-## 📦 Installation
+## Installation
 
 The theme folder goes in `~/.emulationstation/themes/obsidian` on RetroPie.
 
@@ -168,7 +168,7 @@ Pick it under _UI Settings > Theme Set_, then restart EmulationStation.
 
 The scripts in `.bin/` run on the device, from the theme folder.
 
-## 🎬 Scraping Game Assets
+## Scraping Game Assets
 
 The theme is designed around scraped media (covers, screenshots, marquees). EmulationStation's built-in scraper does not produce the artwork the layouts expect. [Skyscraper](https://github.com/Gemba/skyscraper), available from RetroPie Setup, does.
 
@@ -185,7 +185,7 @@ A minimal `~/.skyscraper/artwork.xml`:
 </artwork>
 ```
 
-## 🚀 Launch Images
+## Launch Images
 
 Launch images are optional. They replace RetroPie's default runcommand screen (the screen shown while runcommand starts your emulator) with a per-system image.
 
@@ -236,7 +236,7 @@ Run it:
 .bin/uninstall-launch-images.sh
 ```
 
-## 📚 Custom Collections
+## Custom Collections
 
 The theme ships artwork for game collections and series. In EmulationStation, go to _Menu > Game Collection Settings > Create New Custom Collection from Theme_, pick a collection and start adding games. A script can fill most of them for you.
 
@@ -313,7 +313,7 @@ The script writes `custom-<collection-name>.cfg` files to `~/.emulationstation/c
 
 The script reads your `roms` directory and regex-matches the file names it finds against a preset of known file names for each collection. It is low-tech: the link between a collection and its games is hardcoded in the [script](./.bin/generate-custom-collections.sh), which also lists the file names for each collection. [SUPPORTED_CUSTOM_COLLECTIONS.txt](./SUPPORTED_CUSTOM_COLLECTIONS.txt) lists the collections it fills.
 
-## 💡 Splashscreens
+## Splashscreens
 
 The theme comes with three [RetroPie splashscreens](https://retropie.org.uk/docs/Splashscreen/). Pick one, or let RetroPie show one at random on boot.
 
@@ -346,7 +346,7 @@ Run it:
 
 The script copies the files from `assets/splashscreens/` to `~/RetroPie/splashscreens`. Then pick a splashscreen in RetroPie Setup, as described in the [docs](https://retropie.org.uk/docs/Splashscreen).
 
-## 🎮 Pause Overlays
+## Pause Overlays
 
 RetroArch supports [overlays](https://docs.libretro.com/guides/libretro-overlays/), most commonly used for bezels (border artwork, marquees and the like). Pause overlays combine RetroArch's pause state with toggling an overlay. Here is another repository that does the same thing: [svera/arcade-pause-overlays](https://github.com/svera/arcade-pause-overlays).
 
@@ -417,14 +417,14 @@ The input settings can also be changed in RetroArch's GUI under Configuration > 
 
 Once installed, feel free to go into the `~/.config/retroarch/overlays/pause/` directory and edit the `.cfg` file to your liking.
 
-## 🧰 Development
+## Development
 
 The theme is plain XML and image files. CI checks that every XML file is well-formed and that every file the XML references exists.
 
 > [!TIP]
 > [MAINTENANCE.md](./MAINTENANCE.md) has how to test a change on a device, how to run the checks locally and how to cut a release.
 
-## 🙏 Credits
+## Credits
 
 Obsidian is based on [art-book](https://github.com/anthonycaccese/es-theme-art-book) by anthonycaccese, Carbon v2.5 by Tomaz, Carbon v2.4 by Rookervik (Eric Hettervik), and Simple by Nils Bonenberger. [CARBON_CHANGELOG.txt](./CARBON_CHANGELOG.txt) has the Carbon history.
 
@@ -445,6 +445,6 @@ Obsidian is based on [art-book](https://github.com/anthonycaccese/es-theme-art-b
 
 Game, console and company names, logos and artwork belong to their respective owners. They are used here for identification and are outside the theme's license.
 
-## 📄 License
+## License
 
 The theme's own XML, layouts and original art are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE](./LICENSE). Bundled fonts keep their SIL Open Font License 1.1.
