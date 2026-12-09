@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/tested%20on-RetroPie-red" alt="Tested on RetroPie">
   <img src="https://img.shields.io/badge/screen-16%3A9-informational" alt="Screen: 16:9">
   <img src="https://img.shields.io/badge/EmulationStation-RetroPie-success" alt="EmulationStation, RetroPie">
-  <a href="https://github.com/lioneil/obsidian-es-theme-retropie/actions/workflows/ci.yml"><img src="https://github.com/lioneil/obsidian-es-theme-retropie/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <a href="https://github.com/lioneil/obsidian-es-theme-retropie/releases"><img src="https://img.shields.io/github/v/release/lioneil/obsidian-es-theme-retropie" alt="Latest release"></a>
 </p>
 
